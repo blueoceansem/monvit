@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture
+- Keep the MONVIT acquisition page as a single public index route, with reusable presentation components and lead submission through a validated public server function; this keeps the content journey cohesive while persisting contacts in Lovable Cloud without exposing lead reads.
